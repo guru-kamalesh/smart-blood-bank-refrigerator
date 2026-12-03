@@ -32,12 +32,9 @@ An IoT-enabled cold-chain monitoring and inventory management system for blood b
 - **Door Sensing:** Magnetic reed switch mounted on the refrigerator door to detect `OPEN` and `CLOSED` states (`POST /door`)
   
 ## Proof & Screenshots
+## Hardware & Live System Demo
+[Watch the Smart Blood Bank Refrigerator Hardware & Dashboard Demo]([https://your-video-link-here](https://drive.google.com/file/d/1t5Z8bYYV2VUXCTow1BPl8HcikSxrnhm9/view?usp=drive_link))
 
-### Hardware Assembly
-![ESP32, GSM module, temperature sensor, and reed switch wiring](docs/screenshots/hardware-setup.png)
-
-### Live Dashboard & API
-![Monitoring dashboard showing telemetry and alerts](docs/screenshots/dashboard-view.png)
 ## Project Structure
 
 ```text
