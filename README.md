@@ -30,6 +30,14 @@ An IoT-enabled cold-chain monitoring and inventory management system for blood b
 - **Connectivity:** GSM module for cellular telemetry and alert delivery to the backend API
 - **Temperature Sensing:** Digital temperature sensor inside the refrigerator unit (`POST /temperature`)
 - **Door Sensing:** Magnetic reed switch mounted on the refrigerator door to detect `OPEN` and `CLOSED` states (`POST /door`)
+  
+## Proof & Screenshots
+
+### Hardware Assembly
+![ESP32, GSM module, temperature sensor, and reed switch wiring](docs/screenshots/hardware-setup.png)
+
+### Live Dashboard & API
+![Monitoring dashboard showing telemetry and alerts](docs/screenshots/dashboard-view.png)
 ## Project Structure
 
 ```text
