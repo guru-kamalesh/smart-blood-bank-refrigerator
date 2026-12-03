@@ -24,20 +24,30 @@ An IoT-enabled cold-chain monitoring and inventory management system for blood b
 - **Frontend:** Static HTML dashboard served via FastAPI (`static/index.html`)
 
 ---
+## Hardware Components
 
+- **Controller:** ESP32 microcontroller node
+- **Connectivity:** GSM module for cellular telemetry and alert delivery to the backend API
+- **Temperature Sensing:** Digital temperature sensor inside the refrigerator unit (`POST /temperature`)
+- **Door Sensing:** Magnetic reed switch mounted on the refrigerator door to detect `OPEN` and `CLOSED` states (`POST /door`)
 ## Project Structure
 
 ```text
 smart-blood-bank-refrigerator/
-├── main.py                     # FastAPI application, API routes, and background door monitor
-├── db_test.py                  # Database connection and extension verification script
-├── requirements.txt            # Python dependencies
-├── .env.example                # Environment variable template
-├── .gitignore                  # Git ignore rules
+├── hardware/
+│   ├── README.md
+│   └── esp32_blood_bank_node.ino   # ESP32 firmware (GSM, temp sensor, reed switch)
+├── main.py
+├── db_test.py
+├── requirements.txt
+├── .env.example
+├── .gitignore
+├── README.md
 ├── sql/
-│   ├── schema.sql              # Database tables, constraints, and indexes
-│   ├── sample_data.sql         # Minimal single-row seed script
-│   ├── sample_data_5_each.sql  # Idempotent demo dataset (5 rows per table)
-│   └── display_all_tables.sql  # Verification queries for all 8 tables
+│   ├── schema.sql
+│   ├── sample_data.sql
+│   ├── sample_data_5_each.sql
+│   └── display_all_tables.sql
 └── static/
-    └── index.html              # Web dashboard UI
+    └── index.html
+
