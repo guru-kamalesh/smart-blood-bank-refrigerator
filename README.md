@@ -33,7 +33,7 @@ An IoT-enabled cold-chain monitoring and inventory management system for blood b
   
 ## Proof & Screenshots
 ## Hardware & Live System Demo
-[Watch the Smart Blood Bank Refrigerator Hardware & Dashboard Demo]([https://your-video-link-here](https://drive.google.com/file/d/1t5Z8bYYV2VUXCTow1BPl8HcikSxrnhm9/view?usp=drive_link))
+[Watch the Smart Blood Bank Refrigerator Hardware & Dashboard Demo](https://drive.google.com/file/d/1t5Z8bYYV2VUXCTow1BPl8HcikSxrnhm9/view?usp=drive_link)
 
 ## Project Structure
 
